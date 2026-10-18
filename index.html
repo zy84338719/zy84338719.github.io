@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MurphyYi · 张易</title>
+  <meta name="description" content="MurphyYi（张易）— Go 工程师 · 云原生 · Home Lab。LightCat、PigeonBox 等开源项目。" />
+  <meta name="author" content="MurphyYi" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta property="og:title" content="MurphyYi · 张易" />
+  <meta property="og:description" content="Go engineer · cloud native · home lab" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zy84338719.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1117'/%3E%3Cpath d='M14 42c8-18 14-18 22 0s14 18 22 0' fill='none' stroke='%2341B883' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="28" height="28"><rect width="64" height="64" rx="14" fill="#161b22"/><path d="M14 42c8-18 14-18 22 0s14 18 22 0" fill="none" stroke="#41B883" stroke-width="5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-name">MurphyYi</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#spotlight">项目</a>
+      <a href="#work">作品</a>
+      <a href="#stack">技术栈</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="header-cta" href="https://github.com/zy84338719" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0d1117"/>
+              <stop offset="45%" stop-color="#41B883"/>
+              <stop offset="100%" stop-color="#2c3e50"/>
+            </linearGradient>
+          </defs>
+          <path class="wave-path w1" fill="url(#waveGrad)" opacity="0.55" d="M0,192 C240,260 480,80 720,140 C960,200 1200,260 1440,180 L1440,320 L0,320 Z"/>
+          <path class="wave-path w2" fill="url(#waveGrad)" opacity="0.35" d="M0,220 C280,160 520,280 760,220 C1000,160 1240,200 1440,240 L1440,320 L0,320 Z"/>
+        </svg>
+      </div>
+
+      <div class="hero-inner">
+        <p class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Beijing · Software Engineering
+        </p>
+        <h1 class="hero-title">
+          <span class="hero-name">MurphyYi</span>
+          <span class="hero-zh">张易</span>
+        </h1>
+        <p class="hero-tagline">
+          <span class="typed-line">Go engineer · cloud native · home lab</span>
+        </p>
+        <p class="hero-desc">
+          在做 <strong>LightCat</strong>（TR-069/CWMP ACS）和 <strong>PigeonBox</strong>（匿名口令取件）。
+          喜欢单二进制、可自托管、开箱可观测的软件。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spotlight">看看项目</a>
+          <a class="btn btn-ghost" href="https://murphyyi.com" target="_blank" rel="noopener">博客 murphyyi.com</a>
+          <a class="btn btn-ghost" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">在线简历</a>
+        </div>
+        <ul class="hero-meta">
+          <li><span class="meta-k">角色</span><span class="meta-v">Golang 后端 / 服务端</span></li>
+          <li><span class="meta-k">域</span><span class="meta-v">车控 · 网络设备 · 自托管</span></li>
+          <li><span class="meta-k">响应</span><span class="meta-v">可能较慢，但会回</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="spotlight">
+      <div class="section-head">
+        <p class="section-kicker">Spotlight</p>
+        <h2 class="section-title">正在主推</h2>
+      </div>
+
+      <article class="spotlight-card">
+        <div class="spotlight-main">
+          <div class="spotlight-badge">Open Source · Self-hosted</div>
+          <h3>
+            <a href="https://github.com/pigeonbox/pigeonbox" target="_blank" rel="noopener">PigeonBox</a>
+          </h3>
+          <p class="spotlight-lead">像取快递一样分享文件。</p>
+          <p class="spotlight-body">
+            匿名口令分享文本与文件的开源自托管平台 — 寄件生成口令，对方凭码取件，
+            到期自动销毁，无需注册。
+          </p>
+          <div class="spotlight-links">
+            <a href="https://github.com/pigeonbox/pigeonbox" target="_blank" rel="noopener">仓库</a>
+            <a href="https://github.com/pigeonbox/pigeonbox/releases" target="_blank" rel="noopener">Releases</a>
+            <a href="https://github.com/pigeonbox/pigeonbox/blob/main/docs/architecture.md" target="_blank" rel="noopener">架构图集</a>
+            <a href="https://github.com/pigeonbox" target="_blank" rel="noopener">组织</a>
+          </div>
+        </div>
+        <ul class="spotlight-features">
+          <li>
+            <span class="feat-icon" aria-hidden="true">🔑</span>
+            <div>
+              <strong>匿名口令取件</strong>
+              <span>阅后即焚 · 过期自动清理，不落账号体系</span>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon" aria-hidden="true">🗄️</span>
+            <div>
+              <strong>多存储后端</strong>
+              <span>OpenDAL：本地 / S3 / OSS / COS / WebDAV / FTP / SFTP</span>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon" aria-hidden="true">🚀</span>
+            <div>
+              <strong>多种交付形态</strong>
+              <span>Docker · Helm · Tauri 桌面 · 飞牛 / 群晖 / 威联通 / OpenWrt</span>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon" aria-hidden="true">📊</span>
+            <div>
+              <strong>开箱可观测</strong>
+              <span>Prometheus /metrics · OpenTelemetry 链路追踪可选</span>
+            </div>
+          </li>
+          <li>
+            <span class="feat-icon" aria-hidden="true">🕸️</span>
+            <div>
+              <strong>P2P 联邦（可选）</strong>
+              <span>多节点联邦互认取件 · MCP 端点供 AI 客户端管理</span>
+            </div>
+          </li>
+        </ul>
+      </article>
+
+      <div class="terminal" aria-label="快速启动">
+        <div class="terminal-bar">
+          <span></span><span></span><span></span>
+          <code>docker compose up -d</code>
+        </div>
+        <pre><span class="t-comment"># API :12345 · 前端 :80</span>
+<span class="t-cmd">docker</span> compose up <span class="t-flag">-d</span>
+<span class="t-out">✔ Network pigeonbox_default   Created</span>
+<span class="t-out">✔ Container pigeonbox-api     Started</span>
+<span class="t-out">✔ Container pigeonbox-web     Started</span></pre>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head">
+        <p class="section-kicker">Selected Work</p>
+        <h2 class="section-title">作品集</h2>
+      </div>
+
+      <div class="work-grid">
+        <a class="work-card featured" href="https://github.com/zy84338719/lightcat" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>LightCat 光猫管家</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>单二进制 TR-069/CWMP ACS · 光猫 / FTTR 纳管、光功率告警、固件升级</p>
+          <div class="work-tags"><span>TR-069</span><span>ACS</span><span>Home Lab</span></div>
+        </a>
+
+        <a class="work-card" href="https://github.com/zy84338719/upftp" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>upftp</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>一键 FTP，从服务器取文件到本地 · 全平台发布</p>
+          <div class="work-tags"><span>CLI</span><span>FTP</span></div>
+        </a>
+
+        <a class="work-card" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>resume-easy</h3>
+            <span class="lang">HTML</span>
+          </div>
+          <p>快速简历生成 · 秒开无闪烁 · 自动部署与 PDF</p>
+          <div class="work-tags"><span>简历</span><span>静态站</span></div>
+        </a>
+
+        <a class="work-card" href="http://j2i.murphyyi.com" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>json2idl</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>JSON → Thrift IDL 转换 · 在线工具</p>
+          <div class="work-tags"><span>Thrift</span><span>工具</span></div>
+        </a>
+
+        <a class="work-card" href="https://github.com/zy84338719/open_ikuai" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>open_ikuai</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>爱快路由开放 3.0 SDK</p>
+          <div class="work-tags"><span>SDK</span><span>路由</span></div>
+        </a>
+
+        <a class="work-card" href="https://github.com/zy84338719/miwifi_exporter" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>miwifi_exporter</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>小米路由器 Prometheus exporter</p>
+          <div class="work-tags"><span>Prometheus</span><span>监控</span></div>
+        </a>
+
+        <a class="work-card" href="https://github.com/zy84338719/ikuai_exporter" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>ikuai_exporter</h3>
+            <span class="lang">Go</span>
+          </div>
+          <p>爱快路由 Prometheus exporter</p>
+          <div class="work-tags"><span>Prometheus</span><span>监控</span></div>
+        </a>
+
+        <a class="work-card" href="https://github.com/zy84338719/unix_script" target="_blank" rel="noopener">
+          <div class="work-top">
+            <h3>unix_script</h3>
+            <span class="lang">Shell</span>
+          </div>
+          <p>macOS / Linux 一键安装脚本</p>
+          <div class="work-tags"><span>Shell</span><span>运维</span></div>
+        </a>
+      </div>
+
+      <p class="more-line">
+        更多工具：
+        <a href="https://github.com/zy84338719/docker-install-everything" target="_blank" rel="noopener">docker-install-everything</a>
+        ·
+        <a href="https://github.com/zy84338719/apple-store-helper" target="_blank" rel="noopener">apple-store-helper</a>
+        ·
+        <a href="https://github.com/zy84338719/shorturl-service" target="_blank" rel="noopener">shorturl-service</a>
+        ·
+        <a href="https://github.com/zy84338719/tools-system" target="_blank" rel="noopener">tools-system</a>
+      </p>
+      <p class="more-line">
+        Elsewhere：
+        <a href="https://github.com/yi-nology" target="_blank" rel="noopener">yi-nology</a>
+        ·
+        <a href="https://github.com/yi-nology/common" target="_blank" rel="noopener">common</a>
+        ·
+        <a href="https://github.com/yi-nology/go-book" target="_blank" rel="noopener">go-book</a>
+        ·
+        <a href="https://github.com/yi-nology/git-ferry" target="_blank" rel="noopener">git-ferry</a>
+        ·
+        <a href="https://github.com/yi-nology/cloudwego-template" target="_blank" rel="noopener">cloudwego-template</a>
+        ·
+        <a href="https://github.com/yi-nology/home-system" target="_blank" rel="noopener">home-system</a>
+      </p>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="section-head">
+        <p class="section-kicker">Stack</p>
+        <h2 class="section-title">常用技术</h2>
+      </div>
+      <ul class="stack-list">
+        <li>Go</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Rust</li>
+        <li>Docker</li>
+        <li>Kubernetes</li>
+        <li>Linux</li>
+        <li>MySQL</li>
+        <li>Redis</li>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>Prometheus</li>
+      </ul>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-head">
+        <p class="section-kicker">Contact</p>
+        <h2 class="section-title">找我</h2>
+      </div>
+      <p class="contact-lead">Beijing · 软件工程。消息可能慢一点，但会看。</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:zhangyi@murphyyi.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">zhangyi@murphyyi.com</span>
+        </a>
+        <a class="contact-card" href="https://github.com/zy84338719" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">@zy84338719</span>
+        </a>
+        <a class="contact-card" href="https://murphyyi.com" target="_blank" rel="noopener">
+          <span class="contact-label">Blog</span>
+          <span class="contact-value">murphyyi.com</span>
+        </a>
+        <a class="contact-card" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
+          <span class="contact-label">Resume</span>
+          <span class="contact-value">在线简历</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0d1117"/>
+            <stop offset="50%" stop-color="#41B883"/>
+            <stop offset="100%" stop-color="#2c3e50"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#footGrad)" opacity="0.5" d="M0,60 C240,110 480,10 720,50 C960,90 1200,100 1440,40 L1440,120 L0,120 Z"/>
+      </svg>
+    </div>
+    <div class="footer-inner">
+      <p>© <span id="year">2026</span> MurphyYi · Hosted on GitHub Pages</p>
+      <p class="footer-note">Built with care · emerald on midnight</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
