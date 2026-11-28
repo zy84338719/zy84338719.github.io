@@ -6,7 +6,8 @@
   <title>MurphyYi · 张易 — Go · Cloud Native · Open Source</title>
   <meta name="description" content="MurphyYi（张易）— Go 工程师 · 云原生 · 开源作者。oekit 36 个发版单元、oagentkit Agent 工具链、yi-nology DevOps 矩阵、LightCat、PigeonBox。" />
   <meta name="author" content="MurphyYi" />
-  <meta name="theme-color" content="#0d1117" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f7f5" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117" />
   <meta property="og:title" content="MurphyYi · 张易 — Go · 云原生 · 开源" />
   <meta property="og:description" content="三个开源组织、170+ 仓库、36 个 Go 发版单元。LightCat、PigeonBox、oekit、oagentkit — 把重复的活儿做成矩阵。" />
   <meta property="og:type" content="website" />
@@ -33,6 +34,8 @@
   <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
   <div class="noise" aria-hidden="true"></div>
+  <canvas id="constellation" class="constellation" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header">
     <a class="brand" href="#top">
@@ -45,12 +48,41 @@
       <a href="#universe">矩阵</a>
       <a href="#flagship">旗舰</a>
       <a href="#work">作品</a>
+      <a href="#community">参与</a>
       <a href="#journey">历程</a>
       <a href="#data">数据</a>
       <a href="#contact">联系</a>
     </nav>
-    <a class="header-cta" href="https://github.com/zy84338719" target="_blank" rel="noopener">GitHub</a>
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="切换深浅色主题">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </button>
+      <a class="header-cta" href="https://github.com/zy84338719" target="_blank" rel="noopener">GitHub</a>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
   </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#universe">矩阵</a>
+    <a href="#flagship">旗舰</a>
+    <a href="#work">作品</a>
+    <a href="#community">参与</a>
+    <a href="#journey">历程</a>
+    <a href="#data">数据</a>
+    <a href="#contact">联系</a>
+    <a href="https://github.com/zy84338719" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://murphyyi.com" target="_blank" rel="noopener">博客 ↗</a>
+  </div>
 
   <main id="top">
     <!-- HERO -->
@@ -593,6 +625,12 @@
       <p class="footer-note">170+ repos · 3 orgs · built with care</p>
     </div>
   </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="回到顶部">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
 
   <script src="script.js"></script>
 </body>
