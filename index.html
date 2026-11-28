@@ -34,6 +34,7 @@
       <a href="#universe">矩阵</a>
       <a href="#flagship">旗舰</a>
       <a href="#work">作品</a>
+      <a href="#journey">历程</a>
       <a href="#data">数据</a>
       <a href="#contact">联系</a>
     </nav>
@@ -44,27 +45,27 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-inner">
-        <p class="hero-eyebrow">
+        <p class="hero-eyebrow reveal">
           <span class="pulse-dot" aria-hidden="true"></span>
           Beijing · Building since 2017
         </p>
 
-        <h1 class="hero-title">
+        <h1 class="hero-title reveal">
           <span class="hero-name">MurphyYi</span>
           <span class="hero-zh">张易</span>
         </h1>
 
-        <p class="hero-tagline">
-          <span class="typed-line">Go engineer · cloud native · open source builder</span>
+        <p class="hero-tagline reveal">
+          <span class="typed-line" id="typed-line" data-words='["Go engineer · cloud native · open source builder","维护 oekit / oagentkit / yi-nology","Building LightCat · PigeonBox"]'>Go engineer · cloud native · open source builder</span>
         </p>
 
-        <p class="hero-desc">
+        <p class="hero-desc reveal">
           三个开源组织、<strong>170+ 仓库</strong>、<strong>36 个 Go 发版单元</strong>。
           在做 <strong>LightCat</strong>（TR-069/CWMP ACS）与 <strong>PigeonBox</strong>（匿名口令取件），
           维护 <strong>oekit</strong> 基础组件矩阵与 <strong>oagentkit</strong> Agent 工具链。
         </p>
 
-        <div class="hero-actions">
+        <div class="hero-actions reveal">
           <a class="btn btn-primary" href="#universe">看看开源矩阵</a>
           <a class="btn btn-ghost" href="https://github.com/zy84338719" target="_blank" rel="noopener">@zy84338719</a>
           <a class="btn btn-ghost" href="https://murphyyi.com" target="_blank" rel="noopener">博客</a>
@@ -72,7 +73,7 @@
       </div>
 
       <!-- STAT STRIP -->
-      <div class="stat-strip" id="stats">
+      <div class="stat-strip reveal" id="stats">
         <div class="stat">
           <div class="stat-num"><span data-count="170">0</span><span class="stat-plus">+</span></div>
           <div class="stat-label">GitHub 仓库</div>
@@ -96,16 +97,30 @@
       </div>
     </section>
 
+    <!-- MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Go</span><span>Rust</span><span>Kubernetes</span><span>Docker</span><span>Prometheus</span>
+          <span>OpenTelemetry</span><span>Tauri</span><span>Nacos</span><span>MySQL</span><span>Redis</span>
+          <span>GORM</span><span>Linux</span><span>TypeScript</span><span>Python</span><span>Java</span>
+          <span>Go</span><span>Rust</span><span>Kubernetes</span><span>Docker</span><span>Prometheus</span>
+          <span>OpenTelemetry</span><span>Tauri</span><span>Nacos</span><span>MySQL</span><span>Redis</span>
+          <span>GORM</span><span>Linux</span><span>TypeScript</span><span>Python</span><span>Java</span>
+        </div>
+      </div>
+    </div>
+
     <!-- UNIVERSE -->
     <section class="section" id="universe">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">Open Source Universe</p>
         <h2 class="section-title">开源矩阵</h2>
         <p class="section-sub">不是一个仓库，是几套自成体系的模块矩阵与产品线。</p>
       </div>
 
       <div class="universe-grid">
-        <article class="org-card org-oekit">
+        <article class="org-card org-oekit reveal">
           <div class="org-head">
             <div class="org-icon">OE</div>
             <div>
@@ -130,7 +145,7 @@
           </div>
         </article>
 
-        <article class="org-card org-oagent">
+        <article class="org-card org-oagent reveal">
           <div class="org-head">
             <div class="org-icon">OA</div>
             <div>
@@ -155,7 +170,7 @@
           </div>
         </article>
 
-        <article class="org-card org-yinology">
+        <article class="org-card org-yinology reveal">
           <div class="org-head">
             <div class="org-icon">YN</div>
             <div>
@@ -180,7 +195,7 @@
           </div>
         </article>
 
-        <article class="org-card org-personal">
+        <article class="org-card org-personal reveal">
           <div class="org-head">
             <div class="org-icon">ZY</div>
             <div>
@@ -208,12 +223,12 @@
 
     <!-- FLAGSHIP -->
     <section class="section" id="flagship">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">Flagship</p>
         <h2 class="section-title">正在主推</h2>
       </div>
 
-      <article class="spotlight-card">
+      <article class="spotlight-card reveal">
         <div class="spotlight-main">
           <div class="spotlight-badge">Open Source · Self-hosted</div>
           <h3><a href="https://github.com/pigeonbox/pigeonbox" target="_blank" rel="noopener">PigeonBox</a></h3>
@@ -238,7 +253,7 @@
         </ul>
       </article>
 
-      <article class="spotlight-card spotlight-alt">
+      <article class="spotlight-card spotlight-alt reveal">
         <div class="spotlight-main">
           <div class="spotlight-badge">TR-069 / CWMP · Home Lab</div>
           <h3><a href="https://github.com/zy84338719/lightcat" target="_blank" rel="noopener">LightCat 光猫管家</a></h3>
@@ -261,64 +276,88 @@
       </article>
     </section>
 
+    <!-- TERMINAL SIGNATURE -->
+    <section class="section section-tight" id="terminal">
+      <div class="terminal reveal" aria-label="快速启动">
+        <div class="terminal-bar">
+          <span></span><span></span><span></span>
+          <code>murphy@homelab — zsh</code>
+        </div>
+        <pre class="terminal-body"><span class="t-comment"># 一键起 PigeonBox</span>
+<span class="t-cmd">$</span> docker compose up <span class="t-flag">-d</span>
+<span class="t-out">✔ Network pigeonbox_default   Created</span>
+<span class="t-out">✔ Container pigeonbox-api     Started</span>
+<span class="t-out">✔ Container pigeonbox-web     Started</span>
+
+<span class="t-comment"># 用 LightCat 管光猫</span>
+<span class="t-cmd">$</span> lightcat serve <span class="t-flag">--acs :7547</span>
+<span class="t-out">ACS listening :7547 · 12 devices enrolled · optical power OK</span>
+
+<span class="t-comment"># 拉齐一个经 CI 验证的 oekit 组合</span>
+<span class="t-cmd">$</span> go get github.com/oekit/oekit@latest
+<span class="t-out">go: added github.com/oekit/pkg v0.28.0 · logx v0.9.x · hertz v0.x</span>
+<span class="t-cursor">█</span></pre>
+      </div>
+    </section>
+
     <!-- WORK -->
     <section class="section" id="work">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">Selected Work</p>
         <h2 class="section-title">作品集</h2>
       </div>
 
       <div class="work-grid">
-        <a class="work-card" href="https://github.com/yi-nology/k7s" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/yi-nology/k7s" target="_blank" rel="noopener">
           <div class="work-top"><h3>k7s</h3><span class="lang">Rust · TS</span></div>
           <p>Lens 风格 Kubernetes 全平台监控 · 桌面 / Web / iPad / Android · AI 助手 + 96 个 MCP 工具</p>
           <div class="work-tags"><span>K8s</span><span>Tauri</span><span>可观测</span></div>
         </a>
 
-        <a class="work-card" href="https://github.com/yi-nology/git-ferry" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/yi-nology/git-ferry" target="_blank" rel="noopener">
           <div class="work-top"><h3>GitFerry「摆渡」</h3><span class="lang">Go</span></div>
           <p>跨网 Git 同步微服务 · GitHub / GitLab / Gitee / Gitea · 冷备容灾 · Agent 原生 CLI + MCP</p>
           <div class="work-tags"><span>Git</span><span>同步</span><span>MCP</span></div>
         </a>
 
-        <a class="work-card" href="https://github.com/yi-nology/go-git-platform" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/yi-nology/go-git-platform" target="_blank" rel="noopener">
           <div class="work-top"><h3>go-git-platform</h3><span class="lang">Go</span></div>
           <p>7 大 Git 平台统一 Go SDK · GitHub / GitLab / Gitea / Forgejo / Gitee / GitCode / 工蜂</p>
           <div class="work-tags"><span>SDK</span><span>Git</span></div>
         </a>
 
-        <a class="work-card" href="https://github.com/yi-nology/bianque-hub" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/yi-nology/bianque-hub" target="_blank" rel="noopener">
           <div class="work-top"><h3>bianque 扁鹊</h3><span class="lang">Skills</span></div>
           <p>运维诊断技能 / 专家 / 诊断链 · OS / K8s / 中间件 / 数据库 / CI-CD 一键导入</p>
           <div class="work-tags"><span>诊断</span><span>Agent Skills</span></div>
         </a>
 
-        <a class="work-card" href="https://github.com/zy84338719/upftp" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/zy84338719/upftp" target="_blank" rel="noopener">
           <div class="work-top"><h3>upftp</h3><span class="lang">Go</span></div>
           <p>一键 FTP，从服务器取文件到本地 · 全平台发布</p>
           <div class="work-tags"><span>CLI</span><span>FTP</span></div>
         </a>
 
-        <a class="work-card" href="http://j2i.murphyyi.com" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="http://j2i.murphyyi.com" target="_blank" rel="noopener">
           <div class="work-top"><h3>json2idl</h3><span class="lang">Go</span></div>
           <p>JSON → Thrift IDL 转换 · 在线工具</p>
           <div class="work-tags"><span>Thrift</span><span>工具</span></div>
         </a>
 
-        <a class="work-card" href="https://github.com/zy84338719/miwifi_exporter" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/zy84338719/miwifi_exporter" target="_blank" rel="noopener">
           <div class="work-top"><h3>miwifi_exporter</h3><span class="lang">Go</span></div>
           <p>小米路由器 Prometheus exporter</p>
           <div class="work-tags"><span>Prometheus</span><span>监控</span></div>
         </a>
 
-        <a class="work-card" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
           <div class="work-top"><h3>resume-easy</h3><span class="lang">HTML</span></div>
           <p>快速简历生成 · 秒开无闪烁 · 自动部署与 PDF</p>
           <div class="work-tags"><span>简历</span><span>静态站</span></div>
         </a>
       </div>
 
-      <p class="more-line">
+      <p class="more-line reveal">
         更多工具：
         <a href="https://github.com/zy84338719/open_ikuai" target="_blank" rel="noopener">open_ikuai</a>
         ·
@@ -336,44 +375,88 @@
       </p>
     </section>
 
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="section-head reveal">
+        <p class="section-kicker">Journey</p>
+        <h2 class="section-title">来时路</h2>
+        <p class="section-sub">从写业务到造工具，一路把重复的活儿沉淀成矩阵。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-when">2017</div>
+            <h3>起点</h3>
+            <p>加入 GitHub，开始把日常脚本与小工具开源沉淀。</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-when">2018 – 2021</div>
+            <h3>业务后端</h3>
+            <p>大搜车 / 车易拍、映客积目 — 项目管理、会员权益、增长召回、基础服务。</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-when">2021 – 2024</div>
+            <h3>大厂锤炼</h3>
+            <p>滴滴网约车、集度汽车 — 花小猪业务、车控 / 数字钥匙 / 安全守护。</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-when">2025 –</div>
+            <h3>矩阵化</h3>
+            <p>LightCat、PigeonBox、oekit、oagentkit、yi-nology — 把「反复手写」做成「按需取用」。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- DATA -->
     <section class="section" id="data">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">By the numbers</p>
         <h2 class="section-title">数据一览</h2>
       </div>
 
       <div class="data-grid">
-        <div class="data-card">
+        <div class="data-card reveal">
           <img width="480" height="195" src="https://github-readme-stats.vercel.app/api?username=zy84338719&show_icons=true&theme=vue&hide_border=true&rank_icon=github&title_color=41B883&icon_color=41B883" alt="GitHub stats" loading="lazy" />
         </div>
-        <div class="data-card">
+        <div class="data-card reveal">
           <img width="480" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zy84338719&layout=compact&theme=vue&hide_border=true&langs_count=8&card_width=480&title_color=41B883" alt="Top languages" loading="lazy" />
         </div>
-        <div class="data-card">
+        <div class="data-card reveal">
           <img width="480" height="195" src="https://streak-stats.demolab.com?user=zy84338719&theme=vue&hide_border=true&border_radius=8&date_format=j%20M%5B%20Y%5D&ring=41B883&currStreakNum=41B883&sideNums=41B883&fire=E25822" alt="Streak" loading="lazy" />
         </div>
-        <div class="data-card">
+        <div class="data-card reveal">
           <img width="480" height="195" src="https://github-readme-stats.vercel.app/api/pin/?username=zy84338719&repo=lightcat&theme=vue&hide_border=true&show_owner=false&title_color=41B883&icon_color=41B883" alt="Pinned LightCat" loading="lazy" />
         </div>
       </div>
 
-      <p class="snake-wrap">
+      <div class="snake-wrap reveal">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zy84338719/zy84338719/output/github-snake-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zy84338719/zy84338719/output/github-snake.svg" />
           <img alt="contribution snake" src="https://raw.githubusercontent.com/zy84338719/zy84338719/output/github-snake.svg" loading="lazy" />
         </picture>
-      </p>
+      </div>
     </section>
 
     <!-- STACK -->
     <section class="section" id="stack">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">Stack</p>
         <h2 class="section-title">常用技术</h2>
       </div>
-      <ul class="stack-list">
+      <ul class="stack-list reveal">
         <li>Go</li><li>Rust</li><li>Java</li><li>Python</li><li>TypeScript</li>
         <li>Docker</li><li>Kubernetes</li><li>Linux</li><li>MySQL</li><li>Redis</li>
         <li>Prometheus</li><li>OpenTelemetry</li><li>Nacos</li><li>GORM</li><li>Tauri</li>
@@ -382,25 +465,25 @@
 
     <!-- CONTACT -->
     <section class="section contact" id="contact">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="section-kicker">Contact</p>
         <h2 class="section-title">找我</h2>
       </div>
-      <p class="contact-lead">Beijing · 软件工程。消息可能慢一点，但会看。</p>
+      <p class="contact-lead reveal">Beijing · 软件工程。消息可能慢一点，但会看。</p>
       <div class="contact-grid">
-        <a class="contact-card" href="mailto:zhangyi@murphyyi.com">
+        <a class="contact-card reveal" href="mailto:zhangyi@murphyyi.com">
           <span class="contact-label">Email</span>
           <span class="contact-value">zhangyi@murphyyi.com</span>
         </a>
-        <a class="contact-card" href="https://github.com/zy84338719" target="_blank" rel="noopener">
+        <a class="contact-card reveal" href="https://github.com/zy84338719" target="_blank" rel="noopener">
           <span class="contact-label">GitHub</span>
           <span class="contact-value">@zy84338719</span>
         </a>
-        <a class="contact-card" href="https://murphyyi.com" target="_blank" rel="noopener">
+        <a class="contact-card reveal" href="https://murphyyi.com" target="_blank" rel="noopener">
           <span class="contact-label">Blog</span>
           <span class="contact-value">murphyyi.com</span>
         </a>
-        <a class="contact-card" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
+        <a class="contact-card reveal" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
           <span class="contact-label">Resume</span>
           <span class="contact-value">在线简历</span>
         </a>
