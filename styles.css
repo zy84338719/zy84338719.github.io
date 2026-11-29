@@ -1719,3 +1719,15 @@ strong { color: var(--ink); font-weight: 650; }
     transform: none !important;
   }
 }
+
+/* ── Inline link inside org description ─────────────── */
+
+.inline-link {
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent-glow);
+  transition: border-color 0.18s ease;
+}
+
+.inline-link:hover {
+  border-bottom-color: var(--accent);
+}

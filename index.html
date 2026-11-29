@@ -81,7 +81,7 @@
     <a href="#data">数据</a>
     <a href="#contact">联系</a>
     <a href="https://github.com/zy84338719" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://murphyyi.com" target="_blank" rel="noopener">博客 ↗</a>
+    <a href="https://old.blog.murphyyi.com/" target="_blank" rel="noopener">博客 ↗</a>
   </div>
 
   <main id="top">
@@ -111,7 +111,7 @@
         <div class="hero-actions reveal">
           <a class="btn btn-primary" href="#universe">看看开源矩阵</a>
           <a class="btn btn-ghost" href="https://github.com/zy84338719" target="_blank" rel="noopener">@zy84338719</a>
-          <a class="btn btn-ghost" href="https://murphyyi.com" target="_blank" rel="noopener">博客</a>
+          <a class="btn btn-ghost" href="https://old.blog.murphyyi.com/" target="_blank" rel="noopener">博客</a>
         </div>
       </div>
 
@@ -223,18 +223,18 @@
             <span class="org-badge">50 repos</span>
           </div>
           <p class="org-desc">
-            面向研发与运维的工具箱：Kubernetes 可视化监控、跨网 Git 同步、运维诊断技能链、
-            统一 Git SDK、微服务脚手架。
+            面向研发与运维的工具箱：Git 同步、运维诊断技能链、统一 Git SDK、JumpServer MCP、shell 脚手架、
+            工程交付中心。k7s 全家已迁至 <a href="https://github.com/kube-mate" target="_blank" rel="noopener" class="inline-link">kube-mate</a>。
           </p>
           <div class="org-metrics">
-            <div><b>k7s</b><span>K8s 监控</span></div>
             <div><b>GitFerry</b><span>跨网同步</span></div>
             <div><b>bianque</b><span>运维诊断</span></div>
+            <div><b>shellkit</b><span>Shell 脚手架</span></div>
           </div>
           <div class="org-links">
             <a href="https://github.com/yi-nology" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://github.com/yi-nology/k7s" target="_blank" rel="noopener">k7s</a>
             <a href="https://github.com/yi-nology/git-ferry" target="_blank" rel="noopener">GitFerry</a>
+            <a href="https://github.com/kube-mate/k7s" target="_blank" rel="noopener">k7s → kube-mate</a>
           </div>
         </article>
 
@@ -351,10 +351,10 @@
       </div>
 
       <div class="work-grid">
-        <a class="work-card reveal" href="https://github.com/yi-nology/k7s" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/kube-mate/k7s" target="_blank" rel="noopener">
           <div class="work-top"><h3>k7s</h3><span class="lang">Rust · TS</span></div>
-          <p>Lens 风格 Kubernetes 全平台监控 · 桌面 / Web / iPad / Android · AI 助手 + 96 个 MCP 工具</p>
-          <div class="work-tags"><span>K8s</span><span>Tauri</span><span>可观测</span></div>
+          <p>Lens 风格 Kubernetes 全平台监控 · 桌面 / Web / iPad / Android · AI 助手 + 96 个 MCP 工具 · 现归 kube-mate 组织</p>
+          <div class="work-tags"><span>K8s</span><span>Tauri</span><span>kube-mate</span></div>
         </a>
 
         <a class="work-card reveal" href="https://github.com/yi-nology/git-ferry" target="_blank" rel="noopener">
@@ -381,9 +381,9 @@
           <div class="work-tags"><span>CLI</span><span>FTP</span></div>
         </a>
 
-        <a class="work-card reveal" href="http://j2i.murphyyi.com" target="_blank" rel="noopener">
+        <a class="work-card reveal" href="https://github.com/zy84338719/json2idl" target="_blank" rel="noopener">
           <div class="work-top"><h3>json2idl</h3><span class="lang">Go</span></div>
-          <p>JSON → Thrift IDL 转换 · 在线工具</p>
+          <p>JSON → Thrift IDL 转换 · CLI 与在线工具</p>
           <div class="work-tags"><span>Thrift</span><span>工具</span></div>
         </a>
 
@@ -415,6 +415,24 @@
           <div class="work-top"><h3>code-review-service</h3><span class="lang">Go</span></div>
           <p>AI 代码评审网关 · 接 GitHub / GitLab / Gitea / GitCode · 行内评论 + commit status</p>
           <div class="work-tags"><span>AI 评审</span><span>网关</span></div>
+        </a>
+
+        <a class="work-card reveal" href="https://github.com/yi-nology/shellkit" target="_blank" rel="noopener">
+          <div class="work-top"><h3>shellkit</h3><span class="lang">Bash</span></div>
+          <p>Bash 库 + 脚手架生成器 + CLI 框架 · 基线 Bash 3.2+ · stdout 只给数据，日志走 stderr</p>
+          <div class="work-tags"><span>Shell</span><span>脚手架</span></div>
+        </a>
+
+        <a class="work-card reveal" href="https://github.com/yi-nology/jumpserver-kit" target="_blank" rel="noopener">
+          <div class="work-top"><h3>jumpserver-kit</h3><span class="lang">Go</span></div>
+          <p>JumpServer MCP 共用底座 · 协议层 / 门禁 / 输出契约 / 调用留痕 / 凭据脱敏</p>
+          <div class="work-tags"><span>MCP</span><span>JumpServer</span></div>
+        </a>
+
+        <a class="work-card reveal" href="https://github.com/yi-nology/argus" target="_blank" rel="noopener">
+          <div class="work-top"><h3>Argus</h3><span class="lang">Go · Vue</span></div>
+          <p>工程交付中心 · docker-compose / Helm / 裸 K8s / 发布二进制 / 工程文档 / 产品站点</p>
+          <div class="work-tags"><span>交付</span><span>DevOps</span></div>
         </a>
       </div>
 
@@ -483,13 +501,22 @@
           <div class="community-role">阅读 / 存储栈参考</div>
         </a>
 
-        <a class="community-card reveal" href="https://github.com/open-code-review/open-code-review" target="_blank" rel="noopener">
+        <a class="community-card reveal" href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">
           <div class="community-top">
             <h3>Open Code Review</h3>
-            <span class="stars">Alibaba-scale</span>
+            <span class="stars">57k+ ★</span>
           </div>
-          <p>混合架构代码评审工具 · 确定性流水线 + LLM Agent · 行级精准评论。</p>
-          <div class="community-role">接入 · code-review-service 网关</div>
+          <p>阿里开源混合架构代码评审 · 确定性流水线 + LLM Agent · 行级精准评论。经 code-review-service 网关接入。</p>
+          <div class="community-role">接入方 · 多智能体评审</div>
+        </a>
+
+        <a class="community-card reveal" href="https://github.com/kube-mate/k7s" target="_blank" rel="noopener">
+          <div class="community-top">
+            <h3>k7s @ kube-mate</h3>
+            <span class="stars">9 repos</span>
+          </div>
+          <p>Kubernetes 全平台监控全家桶已迁至 kube-mate 组织 · 桌面 / Web / iOS / Android 四端。</p>
+          <div class="community-role">核心开发 · 新组织 kube-mate</div>
         </a>
 
         <a class="community-card reveal" href="https://github.com/pigeonbox/pigeonbox" target="_blank" rel="noopener">
@@ -607,9 +634,9 @@
           <span class="contact-label">GitHub</span>
           <span class="contact-value">@zy84338719</span>
         </a>
-        <a class="contact-card reveal" href="https://murphyyi.com" target="_blank" rel="noopener">
+        <a class="contact-card reveal" href="https://old.blog.murphyyi.com/" target="_blank" rel="noopener">
           <span class="contact-label">Blog</span>
-          <span class="contact-value">murphyyi.com</span>
+          <span class="contact-value">old.blog.murphyyi.com</span>
         </a>
         <a class="contact-card reveal" href="https://zy84338719.github.io/resume-easy/" target="_blank" rel="noopener">
           <span class="contact-label">Resume</span>
